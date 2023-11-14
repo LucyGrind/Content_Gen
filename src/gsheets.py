@@ -9,8 +9,10 @@ def upload_csv_to_new_worksheet(topic_string):
     scope = ["https://spreadsheets.google.com/feeds", "https://www.googleapis.com/auth/drive"]
   
   # link service account with roles set and api enabled
-    gcp_service_account_key = os.environ.get("GCP_SERVICE_ACCOUNT_KEY")
-    creds = ServiceAccountCredentials.from_json_keyfile_name(gcp_service_account_key, scope)
+    gcp_service_account_json = os.environ.get("GCP_SERVICE_ACCOUNT_KEY")
+    gcp_service_account_info = json.loads(gcp_service_account_json)
+
+    creds = ServiceAccountCredentials.from_json_keyfile_dict(gcp_service_account_info, scope)
     client = gspread.authorize(creds)
 
     spreadsheet = client.open_by_url('https://docs.google.com/spreadsheets/d/12N10KBYoPwFnvu3iTRgfGhVVlNFeo06BxVDlcFnwSC4/edit#gid=1761713442')
