@@ -12,7 +12,8 @@ from urllib.parse import quote
 
 def get_reddit_data(num_posts):
     clientSecretKey = os.environ.get("PRAW_API_KEY")
-    reddit = praw.Reddit(client_id="kMolVsEMMe0041y37FnL_Q",
+    clientID = os.environ.get("PRAW_CLIENT_ID")
+    reddit = praw.Reddit(client_id= clientID,
                          client_secret=clientSecretKey,
                          user_agent="Scraper")
     subreddit = reddit.subreddit("technews")
