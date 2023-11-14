@@ -8,10 +8,7 @@ from bs4 import BeautifulSoup
 from youtube_search import YoutubeSearch
 from youtube_transcript_api import YouTubeTranscriptApi
 from pytube import YouTube
-from dotenv import load_dotenv
 from urllib.parse import quote
-
-load_dotenv()
 
 def get_reddit_data(num_posts):
     clientSecretKey = 'u8gnI-3_I70MZ0H52Wg-RYAytkWWeQ'
