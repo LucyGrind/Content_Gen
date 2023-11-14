@@ -2,8 +2,6 @@ import os
 import json
 import openai
 import pandas as pd
-from dotenv import load_dotenv
-load_dotenv()
 
 
 def summarize(filename, gpt_key, model_name):
