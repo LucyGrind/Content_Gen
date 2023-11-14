@@ -1,3 +1,14 @@
+---
+title: "Matt Upham Content Generator"
+emoji: "📊"
+colorFrom: "red" 
+colorTo: "blue"
+sdk: "gradio"  # SDK used (e.g., gradio, streamlit)
+sdk_version: "4.1.1"  # Version of the SDK
+app_file: "app.py"  # Main file of your app
+pinned: false
+---
+
 # AI News Analyzer
 
 AI News Analyzer is a Python-based application that scrapes, processes, and summarizes news articles, YouTube video transcripts, and Reddit posts related to technology. It performs topic modeling on the collected data and visualizes the results. The project is contributed by AI Camp GI Team, leaded by Andy Yang, and contributed by Bob Fan, Blake Almon, Janice, Rayan Javaid, Lucy Grindler, Ava Tuntikanokporn, and coached by AI Camp's leaders.
