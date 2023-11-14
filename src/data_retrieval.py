@@ -11,7 +11,7 @@ from pytube import YouTube
 from urllib.parse import quote
 
 def get_reddit_data(num_posts):
-    clientSecretKey = 'u8gnI-3_I70MZ0H52Wg-RYAytkWWeQ'
+    clientSecretKey = os.environ.get("PRAW_API_KEY")
     reddit = praw.Reddit(client_id="kMolVsEMMe0041y37FnL_Q",
                          client_secret=clientSecretKey,
                          user_agent="Scraper")
